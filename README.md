@@ -63,6 +63,13 @@ nine times in ten at 0.30; a whole new strategy needs a true gain of about 1.7. 
   must beat the margin c = max(0.10, 5% of the head's Sharpe ratio when that is above 0) by 4.25 standard errors.
   - That is the one-sided test at α = 1e-4, its critical value checked: Student's t at 255 degrees of freedom is
     3.77, and the house's calibration raised it to 4.25 so the false-accept rate holds on the generator's own paths.
+
+
+[![make.fun](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![make.fun rank](https://make.fun/badge/desk-sharpe-climb-20261224/jamte/sharpe-climb/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![make.fun reward](https://make.fun/badge/desk-sharpe-climb-20261224/jamte/sharpe-climb/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+
+[make.fun bounty](https://make.fun/bounty/desk-sharpe-climb-20261224)
   - The standard error is Ledoit–Wolf's delta method, with the paths as independent clusters.
   - A head that loses asks only the 0.10. A head whose Sharpe ratio is beyond ±25 asks 6.5 standard errors.
 - **It survives double costs.** Δ̂ is still above 0 with every cost doubled. If you trade more than 1.5× the head,
